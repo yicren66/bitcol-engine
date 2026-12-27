@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
+*.lib
+*.exp
+*.obj
+*.o
+data/embeddings/
+image/*.png
+image/*.pdf
+.DS_Store
+Thumbs.db

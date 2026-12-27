@@ -1,0 +1,12 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.8
+pillow>=10.0
+psutil>=5.9
+faiss-cpu>=1.7.4
+torch>=2.2
+transformers>=4.48
+datasets>=2.18
+pymupdf>=1.24
+# Optional zero-config C++20 toolchain if system clang++/g++ is unavailable (e.g., Windows):
+# ziglang>=0.13

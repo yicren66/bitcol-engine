@@ -1,0 +1,151 @@
+{
+  "systems": {
+    "Single-Vec HNSW (BGE)": {
+      "ram_mib": 183.81,
+      "ret_p99_ms": 0.94,
+      "gen_mean_ms": 16810.4,
+      "gen_p99_ms": 124724.0,
+      "NDCG@10": 0.5019,
+      "Context_Recall@3": {
+        "mean": 0.4118,
+        "ci95_lo": 0.3327,
+        "ci95_hi": 0.4944
+      },
+      "Context_Recall@5": 0.4853,
+      "Answer_Token_F1": {
+        "mean": 0.1913,
+        "ci95_lo": 0.1681,
+        "ci95_hi": 0.2167
+      },
+      "Context_Lexical_Grounding": {
+        "mean": 0.6009,
+        "ci95_lo": 0.5719,
+        "ci95_hi": 0.6298
+      },
+      "Unmatched_Token_Ratio": 0.3991,
+      "num_queries": 80
+    },
+    "MUVERA (FDE-1024)": {
+      "ram_mib": 240.1,
+      "ret_p99_ms": 1.33,
+      "gen_mean_ms": 4905.0,
+      "gen_p99_ms": 9715.9,
+      "NDCG@10": 0.0403,
+      "Context_Recall@3": {
+        "mean": 0.0281,
+        "ci95_lo": 0.0042,
+        "ci95_hi": 0.0594
+      },
+      "Context_Recall@5": 0.0375,
+      "Answer_Token_F1": {
+        "mean": 0.1264,
+        "ci95_lo": 0.1103,
+        "ci95_hi": 0.1446
+      },
+      "Context_Lexical_Grounding": {
+        "mean": 0.3149,
+        "ci95_lo": 0.2585,
+        "ci95_hi": 0.3666
+      },
+      "Unmatched_Token_Ratio": 0.6851,
+      "num_queries": 80
+    },
+    "PLAID (2-bit)": {
+      "ram_mib": 238.59,
+      "ret_p99_ms": 27.29,
+      "gen_mean_ms": 5906.7,
+      "gen_p99_ms": 9633.8,
+      "NDCG@10": 0.3566,
+      "Context_Recall@3": {
+        "mean": 0.3032,
+        "ci95_lo": 0.2146,
+        "ci95_hi": 0.3857
+      },
+      "Context_Recall@5": 0.3404,
+      "Answer_Token_F1": {
+        "mean": 0.1669,
+        "ci95_lo": 0.1444,
+        "ci95_hi": 0.1913
+      },
+      "Context_Lexical_Grounding": {
+        "mean": 0.5928,
+        "ci95_lo": 0.5554,
+        "ci95_hi": 0.6288
+      },
+      "Unmatched_Token_Ratio": 0.4072,
+      "num_queries": 80
+    },
+    "Exact FP16 ColBERTv2": {
+      "ram_mib": 1478.61,
+      "ret_p99_ms": 1837.64,
+      "gen_mean_ms": 5712.5,
+      "gen_p99_ms": 8997.5,
+      "NDCG@10": 0.3838,
+      "Context_Recall@3": {
+        "mean": 0.3271,
+        "ci95_lo": 0.2363,
+        "ci95_hi": 0.4128
+      },
+      "Context_Recall@5": 0.3624,
+      "Answer_Token_F1": {
+        "mean": 0.1729,
+        "ci95_lo": 0.1486,
+        "ci95_hi": 0.1995
+      },
+      "Context_Lexical_Grounding": {
+        "mean": 0.6114,
+        "ci95_lo": 0.5745,
+        "ci95_hi": 0.6452
+      },
+      "Unmatched_Token_Ratio": 0.3886,
+      "num_queries": 80
+    },
+    "BitCol-Engine (Ours)": {
+      "ram_mib": 60.22,
+      "ret_p99_ms": 7.85,
+      "gen_mean_ms": 5794.7,
+      "gen_p99_ms": 9423.5,
+      "NDCG@10": 0.3547,
+      "Context_Recall@3": {
+        "mean": 0.3085,
+        "ci95_lo": 0.225,
+        "ci95_hi": 0.3953
+      },
+      "Context_Recall@5": 0.3658,
+      "Answer_Token_F1": {
+        "mean": 0.1634,
+        "ci95_lo": 0.1406,
+        "ci95_hi": 0.1879
+      },
+      "Context_Lexical_Grounding": {
+        "mean": 0.6099,
+        "ci95_lo": 0.5726,
+        "ci95_hi": 0.6467
+      },
+      "Unmatched_Token_Ratio": 0.3901,
+      "num_queries": 80
+    }
+  },
+  "paired_bootstrap_diffs": {
+    "BitCol_vs_Exact_CLG": {
+      "diff_mean": -0.0015,
+      "ci95_lo": -0.0291,
+      "ci95_hi": 0.0265
+    },
+    "BitCol_vs_PLAID_CLG": {
+      "diff_mean": 0.0172,
+      "ci95_lo": -0.0114,
+      "ci95_hi": 0.0448
+    },
+    "BitCol_vs_PLAID_F1": {
+      "diff_mean": -0.0035,
+      "ci95_lo": -0.0186,
+      "ci95_hi": 0.011
+    },
+    "BitCol_vs_PLAID_CtxR3": {
+      "diff_mean": 0.0053,
+      "ci95_lo": -0.0344,
+      "ci95_hi": 0.046
+    }
+  }
+}
